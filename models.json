@@ -1,0 +1,9 @@
+{
+  "models": [
+    {
+      "id": "tokai-teio",
+      "name": "Tokai Teio",
+      "url": "https://huggingface.co"
+    }
+  ]
+}
